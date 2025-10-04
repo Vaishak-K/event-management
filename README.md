@@ -74,7 +74,7 @@ Swagger docs at: [http://localhost:8000/docs](http://localhost:8000/docs)
 2. **Install dependencies:**
 
    ```bash
-   npm install
+   pnpm install
    ```
 
 3. **Configure environment:**
@@ -87,7 +87,7 @@ Swagger docs at: [http://localhost:8000/docs](http://localhost:8000/docs)
 4. **Start development server:**
 
    ```bash
-   npm run dev
+   pnpm run dev
    ```
 
 Frontend will be available at: [http://localhost:3000](http://localhost:3000)
